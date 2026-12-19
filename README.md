@@ -46,7 +46,7 @@ To push to GitHub, create an empty repository and use its actual URL:
 
 ```powershell
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+https://github.com/prathmesh198/BlueStock_day1
 git push -u origin main
 ```
 
